@@ -1,7 +1,7 @@
 // Lantern Hollow — staged frames for the three screenshots. Each shot freezes the
 // world at a fixed moment, so the same seed always paints the same frame:
 //   ?shot=start — title over the dark garden, Mira waiting by the path.
-//   ?shot=play  — mid-game: key found, lantern lit, Mira at the gate, a line spoken.
+//   ?shot=play  — mid-game: key found, jar in hand, Mira at the dark lantern.
 //   ?shot=end   — the gate open, lanterns burning, the ending panel up.
 import { freshWorld, say } from './world.js';
 import { LINES } from './config.js';
@@ -17,17 +17,19 @@ export function stageShot(shot, seed) {
     return { world, mode: 'title' };
   }
   if (shot === 'play') {
-    world.time = 6.0;
+    // Key found, jar still in hand, lantern not yet lit: Mira stands at the
+    // lantern about to light it, both inventory objects on show.
+    world.time = 5.0;
     world.flags.wellDone = true;
-    world.flags.lanternLit = true;
-    world.inventory = ['brass-key'];
-    world.clicks = 3;
-    world.mira.x = 930;
-    world.mira.tx = 930;
-    world.mira.face = 1;
-    world.dialogue = LINES.gateLocked;
+    world.flags.lanternLit = false;
+    world.inventory = ['firefly-jar', 'brass-key'];
+    world.clicks = 2;
+    world.mira.x = 712;
+    world.mira.tx = 712;
+    world.mira.face = -1;
+    world.dialogue = LINES.lanternReady;
     world.dialogueUntil = 999;
-    world.hover = 'gate';
+    world.hover = 'lantern';
     return { world, mode: 'play' };
   }
   if (shot === 'end') {
