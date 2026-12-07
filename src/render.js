@@ -286,11 +286,11 @@ function drawHotspotMarks(ctx, world) {
 
 function drawInventory(ctx, world) {
   ctx.fillStyle = PALETTE.panel;
-  rr(ctx, 24, INVENTORY_Y, 340, 56, 10);
+  rr(ctx, 24, INVENTORY_Y, 480, 56, 10);
   ctx.fill();
   ctx.strokeStyle = PALETTE.panelEdge;
   ctx.lineWidth = 2;
-  rr(ctx, 24, INVENTORY_Y, 340, 56, 10);
+  rr(ctx, 24, INVENTORY_Y, 480, 56, 10);
   ctx.stroke();
   ctx.fillStyle = PALETTE.inkDim;
   ctx.font = 'bold 13px Georgia, serif';

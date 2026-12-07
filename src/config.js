@@ -72,6 +72,7 @@ export const LINES = {
   wellEmpty: 'Mira: Nothing left down there but my own echo.',
   lanternLit: 'Mira: There — the lantern drinks the fireflies’ light. Warm at last.',
   lanternNeed: 'Mira: Dark glass, cold wick. I need something that glows on its own.',
+  lanternReady: 'Mira: The lantern\u2019s dark. My jar still glows \u2014 let\u2019s light it.',
   gateLocked: 'Mira: Locked tight. The keyhole is brass — a brass key should fit.',
   gateOpen: 'Mira: The gate swings open. Lantern Hollow is lit again!',
   jarFound: 'Mira: Fireflies in a jar — a pocketful of stars.',
